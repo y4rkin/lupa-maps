@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px system-ui, sans-serif; margin: 12px; width: 220px; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  label { display: block; padding: 4px 0; cursor: pointer; }
+  p { color: #666; margin: 8px 0 0; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>Lupa</h1>
+  <form id="f">
+    <label><input type="radio" name="scale" value="1"> Off</label>
+    <label><input type="radio" name="scale" value="1.5"> 1.5× detail</label>
+    <label><input type="radio" name="scale" value="2"> 2× detail</label>
+    <label><input type="radio" name="scale" value="3"> 3× detail (heavy)</label>
+  </form>
+  <p>Higher detail also makes map labels smaller.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
