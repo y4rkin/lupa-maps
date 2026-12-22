@@ -2,6 +2,8 @@
 
 A Chrome extension that makes Google Maps load sharper satellite imagery.
 
+![Off vs 2×](images/off-vs-2x.png)
+
 Google Maps chooses how detailed its satellite tiles are based on the map's size in CSS pixels, and ignores your screen's pixel density. So the imagery often stays blurry until you zoom in one more step.
 
 This extension renders the map larger internally (adjustable, 2× by default) and scales it back down to fit. As a result, the more detailed tiles load, while the search box, side panel and buttons keep their normal size.
