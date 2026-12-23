@@ -3,10 +3,21 @@
 <head>
 <meta charset="utf-8">
 <style>
-  body { font: 13px system-ui, sans-serif; margin: 12px; width: 220px; }
+  :root { color-scheme: light dark; }
+  body {
+    font: 13px system-ui, sans-serif; margin: 0; padding: 12px; width: 220px;
+    background: #f1f3f4; color: #202124;
+  }
   h1 { font-size: 14px; margin: 0 0 8px; }
   label { display: block; padding: 4px 0; cursor: pointer; }
-  p { color: #666; margin: 8px 0 0; font-size: 12px; }
+  /* Dark enough that Chrome draws a white gap inside the checked radio. */
+  input { accent-color: #00796b; }
+  p { color: #5f6368; margin: 8px 0 0; font-size: 12px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #292a2d; color: #e8eaed; }
+    p { color: #9aa0a6; }
+    input { accent-color: #26a69a; }
+  }
 </style>
 </head>
 <body>

@@ -1,14 +1,25 @@
 {
   "manifest_version": 3,
   "name": "Lupa",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "minimum_chrome_version": "128",
   "description": "Makes Google Maps load higher-resolution satellite imagery by rendering the map larger and scaling it down (supersampling).",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [
     "storage"
   ],
   "action": {
     "default_title": "Lupa",
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
   },
   "content_scripts": [
     {

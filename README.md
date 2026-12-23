@@ -1,4 +1,4 @@
-# Lupa
+# <img src="icons/icon128.png" alt="" width="25"> Lupa
 
 A Chrome extension that makes Google Maps load sharper satellite imagery.
 
@@ -12,9 +12,9 @@ Not affiliated with Google.
 
 ## Install
 
-1. Download or clone this repository.
+1. Download the latest `lupa-x.y.z.zip` from [Releases](../../releases/latest) and unzip it to a folder you'll keep. Chrome loads the extension from that folder, so deleting it removes the extension. You can also directly clone the repository instead.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the repository folder.
+3. Click **Load unpacked** and select that folder.
 4. Open Google Maps and reload the page.
 
 Use the toolbar button to choose Off, 1.5×, 2× or 3×.
