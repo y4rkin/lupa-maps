@@ -7,6 +7,13 @@
 (() => {
   "use strict";
 
+  // Firefox injects content scripts again into open tabs when the add-on is
+  // reloaded. A second copy would scale the coordinates twice, so keep the
+  // first one; it still follows the setting through the attribute.
+  const KEY = Symbol.for("lupa");
+  if (window[KEY]) return;
+  window[KEY] = true;
+
   let scale = 1; // 1 = off
   let box = null; // the zoomed map container
   let popupFixPausedUntil = 0;

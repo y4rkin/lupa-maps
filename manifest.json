@@ -3,6 +3,15 @@
   "name": "Lupa",
   "version": "1.1.0",
   "minimum_chrome_version": "128",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "lupa@y4rkin.github.io",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
   "description": "Makes Google Maps load higher-resolution satellite imagery by rendering the map larger and scaling it down (supersampling).",
   "icons": {
     "16": "icons/icon16.png",
